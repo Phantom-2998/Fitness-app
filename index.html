@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VitalFlow - Your premium health, fitness & workout companion with structured diet plans for body and brain optimization.">
+    <meta name="keywords" content="fitness, health, workout, diet, brain food, nutrition, exercise, wellness">
+    <meta name="author" content="VitalFlow">
+    <meta name="theme-color" content="#0a0e1a">
+    <title>VitalFlow — Health, Fitness & Brain Nutrition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ambient Background Effects -->
+    <div class="ambient-bg">
+        <div class="ambient-orb ambient-orb-1"></div>
+        <div class="ambient-orb ambient-orb-2"></div>
+        <div class="ambient-orb ambient-orb-3"></div>
+    </div>
+
+    <!-- Mobile Header -->
+    <header class="mobile-header" id="mobileHeader">
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="mobile-logo">
+            <svg class="logo-icon" viewBox="0 0 32 32" width="28" height="28">
+                <defs>
+                    <linearGradient id="logoGradMobile" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#00d4aa"/>
+                        <stop offset="100%" style="stop-color:#7c3aed"/>
+                    </linearGradient>
+                </defs>
+                <path d="M16 2C8.268 2 2 8.268 2 16s6.268 14 14 14 14-6.268 14-14S23.732 2 16 2zm0 4a3 3 0 110 6 3 3 0 010-6zm-5 14c0-2.761 2.239-5 5-5s5 2.239 5 5v1H11v-1z" fill="url(#logoGradMobile)"/>
+                <path d="M16 14l3 4h-2v4h-2v-4h-2l3-4z" fill="#0a0e1a"/>
+            </svg>
+            <span>VitalFlow</span>
+        </div>
+        <div class="header-time" id="headerTime"></div>
+    </header>
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <svg class="logo-icon" viewBox="0 0 32 32" width="36" height="36">
+                    <defs>
+                        <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#00d4aa"/>
+                            <stop offset="100%" style="stop-color:#7c3aed"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M16 2C8.268 2 2 8.268 2 16s6.268 14 14 14 14-6.268 14-14S23.732 2 16 2zm0 4a3 3 0 110 6 3 3 0 010-6zm-5 14c0-2.761 2.239-5 5-5s5 2.239 5 5v1H11v-1z" fill="url(#logoGrad)"/>
+                    <path d="M16 14l3 4h-2v4h-2v-4h-2l3-4z" fill="#0a0e1a"/>
+                </svg>
+                <div class="logo-text">
+                    <h1>VitalFlow</h1>
+                    <span class="logo-tagline">Mind & Body</span>
+                </div>
+            </div>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li>
+                <a href="#dashboard" class="nav-link active" data-page="dashboard" id="nav-dashboard">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7" rx="1"/>
+                        <rect x="14" y="3" width="7" height="7" rx="1"/>
+                        <rect x="3" y="14" width="7" height="7" rx="1"/>
+                        <rect x="14" y="14" width="7" height="7" rx="1"/>
+                    </svg>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+            <li>
+                <a href="#workouts" class="nav-link" data-page="workouts" id="nav-workouts">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6.5 6.5a2 2 0 013 0l.5.5.5-.5a2 2 0 013 0"/>
+                        <path d="M3 12h18"/>
+                        <path d="M7 12v4a2 2 0 002 2h6a2 2 0 002-2v-4"/>
+                        <line x1="12" y1="3" x2="12" y2="8"/>
+                        <line x1="6" y1="8" x2="6" y2="16"/>
+                        <line x1="18" y1="8" x2="18" y2="16"/>
+                        <rect x="4" y="7" width="4" height="2" rx="1"/>
+                        <rect x="16" y="7" width="4" height="2" rx="1"/>
+                        <rect x="4" y="15" width="4" height="2" rx="1"/>
+                        <rect x="16" y="15" width="4" height="2" rx="1"/>
+                    </svg>
+                    <span>Workouts</span>
+                </a>
+            </li>
+            <li>
+                <a href="#body-diet" class="nav-link" data-page="body-diet" id="nav-body-diet">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2a5 5 0 015 5c0 2-1 3-2 4l-1 1v2h-4v-2l-1-1c-1-1-2-2-2-4a5 5 0 015-5z"/>
+                        <path d="M9 18h6"/>
+                        <path d="M10 22h4"/>
+                        <line x1="12" y1="2" x2="12" y2="6"/>
+                        <circle cx="12" cy="9" r="2"/>
+                    </svg>
+                    <span>Body Diet</span>
+                </a>
+            </li>
+            <li>
+                <a href="#brain-diet" class="nav-link" data-page="brain-diet" id="nav-brain-diet">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2a7 7 0 017 7c0 3-2 5.5-4 7-.5.5-1 1.5-1 2.5V20h-4v-1.5c0-1-.5-2-1-2.5-2-1.5-4-4-4-7a7 7 0 017-7z"/>
+                        <path d="M9 20h6"/>
+                        <path d="M10 22h4"/>
+                        <path d="M9 9c0-1.5 1.5-3 3-3"/>
+                    </svg>
+                    <span>Brain Diet</span>
+                </a>
+            </li>
+            <li>
+                <a href="#progress" class="nav-link" data-page="progress" id="nav-progress">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="22,12 18,12 15,21 9,3 6,12 2,12"/>
+                    </svg>
+                    <span>Progress</span>
+                </a>
+            </li>
+            <li>
+                <a href="#bmi-calculator" class="nav-link" data-page="bmi-calculator" id="nav-bmi-calculator">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="4" y="2" width="16" height="20" rx="2"/>
+                        <line x1="8" y1="6" x2="16" y2="6"/>
+                        <rect x="7" y="10" width="3" height="2" rx="0.5"/>
+                        <rect x="11" y="10" width="3" height="2" rx="0.5"/>
+                        <rect x="15" y="10" width="3" height="2" rx="0.5" fill="currentColor" opacity="0.3"/>
+                        <rect x="7" y="14" width="3" height="2" rx="0.5"/>
+                        <rect x="11" y="14" width="3" height="2" rx="0.5"/>
+                        <rect x="15" y="14" width="3" height="2" rx="0.5"/>
+                        <rect x="7" y="18" width="3" height="2" rx="0.5"/>
+                        <rect x="11" y="18" width="3" height="2" rx="0.5"/>
+                        <rect x="15" y="18" width="3" height="2" rx="0.5"/>
+                    </svg>
+                    <span>BMI Calc</span>
+                </a>
+            </li>
+        </ul>
+
+        <div class="sidebar-footer">
+            <div class="user-profile" id="userProfile">
+                <div class="user-avatar">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="8" r="4"/>
+                        <path d="M4 20c0-4 4-7 8-7s8 3 8 7"/>
+                    </svg>
+                </div>
+                <div class="user-info">
+                    <span class="user-name" id="userName">Athlete</span>
+                    <span class="user-level" id="userLevel">Level 1</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Overlay for mobile -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Main Content Area -->
+    <main class="main-content" id="mainContent">
+        <!-- Pages are rendered dynamically by app.js -->
+        <div class="page active" id="page-dashboard"></div>
+        <div class="page" id="page-workouts"></div>
+        <div class="page" id="page-body-diet"></div>
+        <div class="page" id="page-brain-diet"></div>
+        <div class="page" id="page-progress"></div>
+        <div class="page" id="page-bmi-calculator"></div>
+    </main>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Workout Timer Modal -->
+    <div class="modal-overlay" id="timerModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>Workout Timer</h3>
+                <button class="modal-close" id="closeTimerModal" aria-label="Close timer">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="timer-display" id="timerDisplay">00:00</div>
+                <div class="timer-label" id="timerLabel">Ready</div>
+                <div class="timer-controls">
+                    <button class="btn btn-primary" id="timerStart">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg>
+                        Start
+                    </button>
+                    <button class="btn btn-secondary" id="timerPause">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                        Pause
+                    </button>
+                    <button class="btn btn-outline" id="timerReset">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1,4 1,10 7,10"/><path d="M3.51 15a9 9 0 102.13-9.36L1 10"/></svg>
+                        Reset
+                    </button>
+                </div>
+                <div class="rest-timer-section">
+                    <h4>Rest Timer</h4>
+                    <div class="rest-presets">
+                        <button class="rest-btn" data-seconds="30">30s</button>
+                        <button class="rest-btn" data-seconds="60">60s</button>
+                        <button class="rest-btn" data-seconds="90">90s</button>
+                        <button class="rest-btn" data-seconds="120">2m</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
